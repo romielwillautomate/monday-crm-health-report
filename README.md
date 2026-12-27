@@ -262,4 +262,6 @@ Full results, the requests the workflow sent and how the test data was built: [d
 Built by **Romiel Inolino**, AI and CRM Automation Specialist working with GoHighLevel, Monday.com, ClickUp, n8n, Make and Zapier.
 Portfolio and case studies: [romielwillautomate.dev](https://romielwillautomate.dev)
 
+More builds explained step by step: [Romiel will Automate on LinkedIn](https://www.linkedin.com/company/romiel-will-automate/)
+
 This repository is a portfolio implementation. Credentials, API keys and customer data are not included, and all test data is made up.
